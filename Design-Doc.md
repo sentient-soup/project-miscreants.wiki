@@ -7,7 +7,6 @@ To make a match game as laid out in the
 ***
 
 ## General Breakdown
-***
 ### Display
 * Display jackpot tiers and corresponding values.
 * Display coins in a random location.
